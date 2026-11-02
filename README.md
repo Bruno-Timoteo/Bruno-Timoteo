@@ -1,8 +1,8 @@
 ## Olá!!
 
-Os meus repositórios são um caderno aberto de estudos ou de projetos. Fique à vontade para olhar.
+Os meus repositórios são um caderno aberto de estudos. Fique à vontade para olhar!
 
-Tenho um interesse especial pela Segurança Cibernética. Desejo poder trabalhar com Segurança Ofensiva, especialmente com Pentesting e Engenharia Reversa.
+Tenho um grande interesse pela Segurança Cibernética, especialmente com Segurança Ofensiva. Desejo, no futuro, poder trabalhar com Pentesting ou Engenharia Reversa.
 
 De vez em quando também mexo com Frontend.
 
