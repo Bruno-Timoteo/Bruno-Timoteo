@@ -1,17 +1,19 @@
-## Olá!!
+## Olá! 👋
 
-Os meus repositórios são um caderno aberto de estudos. Fique à vontade para olhar!
+Formado em Técnico em Desenvolvimento de Sistemas pelo IFSP, tenho interesse em desenvolvimento de software, especialmente aplicações web.
 
-Tenho um grande interesse pela Segurança Cibernética, especialmente com Segurança Ofensiva. Desejo, no futuro, poder trabalhar com Pentesting ou Engenharia Reversa.
+Tenho experiência com desenvolvimento frontend, integração com APIs, análise de sistemas, sustentação de aplicações, investigação de problemas e testes de software.
 
-De vez em quando também mexo com Frontend.
+### Tecnologias
 
-##
+- **Frontend:** React, TypeScript, Tailwind CSS, Zustand
+- **Backend:** Python, Flask, APIs REST
+- **Banco de dados:** SQL Server, MySQL, SQLite
+- **Ferramentas:** Git, GitHub, Docker, Linux
 
-Sobre mim:
+### Além da tecnologia
+
 - Utilizo Fedora Linux 🐧
+- Tenho interesse em Segurança Cibernética e Segurança Ofensiva.
 - Gosto muito de música 🎵
-- Fã de Blade Runner 🌧️
-
-##
-[![GitHub Stats](https://github-stats-extended.vercel.app/api/top-langs?username=Bruno-Timoteo&langs_count=5&theme=nord)](https://github-stats-extended.vercel.app/api/top-langs?username=Bruno-Timoteo&langs_count=5&theme=nord)
+- Fã de *Blade Runner* 🌧️
