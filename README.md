@@ -14,4 +14,4 @@ Sobre mim:
 - Fã de Blade Runner 🌧️
 
 ##
-[![GitHub Stats](https://github-stats-extended.vercel.app/api/top-langs?username=Bruno-Timoteo&langs_count=5&theme=nord)](https://github-stats-extended.vercel.app/api/top-langs?username=anuraghazra&langs_count=5&theme=nord)
+[![GitHub Stats](https://github-stats-extended.vercel.app/api/top-langs?username=Bruno-Timoteo&langs_count=5&theme=nord)](https://github-stats-extended.vercel.app/api/top-langs?username=Bruno-Timoteo&langs_count=5&theme=nord)
